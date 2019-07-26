@@ -10,6 +10,8 @@ managing data workflows using Google Cloud as fast and re-usable as possible, al
 building advertising solutions.
 
 ![StarThinker Screen Shots](tutorials/images/recipes.png)
+![StarThinker Screen Shots](https://user-images.githubusercontent.com/52214172/61969054-6ec2fc80-af8e-11e9-86bf-ec1b43f2275d.png)
+
 
 ## Why Use The StarThinker Open Source Code?
 
