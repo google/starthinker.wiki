@@ -1,1 +1,0 @@
-[Paul's MD file](https://team.git.corp.google.com/cse-dclk/starthinker/+/refs/heads/master/tutorials/README.md)
