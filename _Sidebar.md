@@ -1,1 +1,1 @@
-[test1](tutorials/README.md)
+[test1](https://raw.githubusercontent.com/google/starthinker/master/tutorials/task.md)
