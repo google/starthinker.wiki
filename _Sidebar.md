@@ -1,1 +1,1 @@
-[test1](starthinker/tutorials/README.md)
+[test1](tutorials/README.md)
