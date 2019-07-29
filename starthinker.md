@@ -1,1 +1,0 @@
-[test1](https://github.com/google/starthinker/blob/master/tutorials/README.md)
