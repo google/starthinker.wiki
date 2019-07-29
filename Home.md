@@ -71,7 +71,7 @@ To make deployment easy and well documented, StarThinker is packaged with a depl
 the process.  The script uses bash commands just like a user would from the command line, making it a
 how to document as well.  The deployment script runs in any UNIX environment and can 
 
-![StarThinker Deploy Script](tutorials/images/deploy.png)
+![StarThinker Deploy Script](https://github.com/google/starthinker/blob/master/docs/images/deploy.png)
 
 
 ## SarThinker Enterprise Solution Gallery
