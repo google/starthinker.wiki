@@ -1,1 +1,1 @@
-(https://github.com/google/starthinker/blob/master/tutorials/README.md)
+[Starthinker tutorials](https://github.com/google/starthinker/blob/master/tutorials/README.md)
