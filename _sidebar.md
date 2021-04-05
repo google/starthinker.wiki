@@ -12,3 +12,9 @@
 
 **[Contributing Code Or Recipes](https://github.com/google/starthinker/blob/master/CONTRIBUTING.md)**
 <br/>Quick instructions for sending in patches, open to anyone.
+
+**[Solution Roadmap](https://github.com/google/starthinker/projects/1)**
+List of solution recipes being built and released.  Great place to find ways to collaborate with gTech.
+
+**[Framework Roadmap](https://github.com/google/starthinker/projects/2)**
+List of changes to the framework.  See where things are going architecturally.
