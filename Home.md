@@ -24,7 +24,7 @@ To provide a media agency dev team accelerator kit that allows partners to up le
 
 # How To Request Solutions Or Features
 **[Create An Issue](https://github.com/google/starthinker/issues)**
-We're happy to make patches or collaborate on solutions, for larger or custom asks please got through our sales team.
+We're happy to make patches or collaborate, for large or custom asks please work with Google sales team.
 
 **[Solution Roadmap](https://github.com/google/starthinker/projects/1)**
 List of solution recipes being built and released.  Great place to find ways to collaborate with gTech.
