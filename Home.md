@@ -18,6 +18,10 @@ To provide a media agency dev team accelerator kit that allows partners to up le
 **[Blog](https://medium.com/starthinker)**
 <br/>Articles about new solutions, industry insights, and tips for getting the most out of solutions.
 
+**[Access All Assets](https://groups.google.com/g/starthinker-assets)**
+<br/>Self add, group membership grants access all assets such as Sheets and Dashboards used in recipes.
+<br/>Google corporate policy prevents us from sharing Drive Resources without a Google Group Membership. 
+
 # How To Request Solutions Or Features
 **[Solution Roadmap](https://github.com/google/starthinker/projects/1)**
 List of solution recipes being built and released.  Great place to find ways to collaborate with gTech.
