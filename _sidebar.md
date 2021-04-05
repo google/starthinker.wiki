@@ -10,5 +10,5 @@
 **[Blog](https://medium.com/starthinker)**
 <br/>Articles about new solutions, industry insights, and tips for getting the most out of solutions.
 
-**[Contributing Code Or Recipes](https://github.com/google/starthinker/blob/master/CONTRIBUTING.md)
+**[Contributing Code Or Recipes](https://github.com/google/starthinker/blob/master/CONTRIBUTING.md)**
 <br/>Quick instructions for sending in patches, open to anyone.
